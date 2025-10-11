@@ -9,7 +9,6 @@ __pycache__/
 *.pyc
 
 # Environment files
-.env
 
 # SQLite database file (generated at runtime)
 backend/instance/jobs.db
@@ -17,7 +16,6 @@ backend/instance/jobs.db
 # OS / IDE files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Logs
@@ -28,3 +26,8 @@ frontend/build/
 
 # Large media files
 *.mp4
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
+node_modules

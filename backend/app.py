@@ -4,6 +4,8 @@ from models import db
 from routes import api
 from config import Config
 
+import utils.transport
+import utils.session
 def create_app(config_class=Config):
     app = Flask(__name__)
     app.config.from_object(config_class)
